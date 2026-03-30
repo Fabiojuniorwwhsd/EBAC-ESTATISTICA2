@@ -24,5 +24,9 @@ Ecommerce dataset used for exploratory analysis and interactive visualization.
 - `ecommerce_estatistica.csv` -> dataset used in the project
 - `requirements.txt` -> project dependencies
 
+## How to run
+- Install the dependencies with `pip install -r requirements.txt`
+- Run the application with `python app.py`
+
 ## Status
 Completed as a study project and open for future improvements.
