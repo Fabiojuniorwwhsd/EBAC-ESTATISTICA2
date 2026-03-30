@@ -1,40 +1,28 @@
-# Dashboard Interativo (Dash) — E-commerce
+# Ecommerce Dash Dashboard
 
-Este projeto atende ao requisito da atividade: criar uma **aplicação Dash** para visualizar, de forma **interativa**, os gráficos do módulo de análise exploratória.
+Interactive ecommerce dashboard built with Python and Dash.
 
-## ✅ O que foi implementado
-- Leitura do arquivo `ecommerce_estatistica.csv` em um DataFrame.
-- Dashboard **Dash + Plotly** com filtros interativos (Marca, Material, Gênero e Temporada).
-- Gráficos interativos:
-  - Histograma do Preço
-  - Densidade do Preço (aproximação)
-  - Dispersão (Preço vs Nota)
-  - Regressão (Avaliações vs Qtd_Vendidos_Cod) quando disponível
-  - Heatmap de correlação (variáveis numéricas)
-  - Barras: Top 10 Marcas
-  - Pizza: Top 5 Materiais + Outros
+## Objective
+Create an interactive dashboard to explore ecommerce data through visual analysis.
 
-## ▶️ Como executar localmente
-1. Instale as dependências:
+## Tools
+- Python
+- Dash
+- Plotly
+- Pandas
 
-```bash
-pip install -r requirements.txt
-```
+## Dataset
+Ecommerce dataset used for exploratory analysis and interactive visualization.
 
-2. Rode a aplicação:
+## Main features
+- Interactive charts
+- Visual exploration of ecommerce data
+- Dashboard built for analytical navigation
 
-```bash
-python app.py
-```
+## Project structure
+- `app.py` -> main dashboard application
+- `ecommerce_estatistica.csv` -> dataset used in the project
+- `requirements.txt` -> project dependencies
 
-3. Acesse no navegador:
-
-- http://127.0.0.1:8050
-
-## 📁 Arquivos
-- `app.py` — aplicação Dash
-- `requirements.txt` — dependências
-- `ecommerce_estatistica.csv` — dataset
-
-## 👤 Autor
-Fabio Eduardo de Jesus Junior
+## Status
+Completed as a study project and open for future improvements.
